@@ -1,0 +1,26 @@
+.totop {
+  position: fixed;
+  bottom: 22px;
+  inset-inline-start: 22px; 
+  z-index: 50;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: var(--pink);
+  color: var(--wine-800);
+  display: grid;
+  place-items: center;
+  box-shadow: 0 8px 20px rgba(46, 16, 25, 0.35);
+  opacity: 0;
+  transform: translateY(20px) scale(0.6);
+  pointer-events: none;
+  transition: opacity 0.35s ease, transform 0.45s cubic-bezier(0.3, 1.6, 0.5, 1), background 0.2s, color 0.2s;
+}
+.totop.is-visible { opacity: 1; transform: none; pointer-events: auto; }
+.totop:hover { background: var(--wine-700); color: #fff; transform: translateY(-3px); }
+.totop svg { animation: arrowBob 1.6s ease-in-out infinite; }
+
+@keyframes arrowBob {
+  0%, 100% { transform: translateY(1px); }
+  50%      { transform: translateY(-2px); }
+}

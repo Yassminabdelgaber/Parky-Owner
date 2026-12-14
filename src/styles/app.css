@@ -1,0 +1,23 @@
+.page {
+  padding-top: 62px;
+  animation: pageIn 0.6s ease backwards;
+}
+/* home starts under a transparent navbar */
+.page--home { padding-top: 0; }
+@keyframes pageIn {
+  from { opacity: 0; transform: translateY(14px); }
+}
+
+[id] { scroll-margin-top: 70px; }
+
+.ripple {
+  position: absolute;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.55);
+  transform: scale(0);
+  animation: rippleAnim 0.6s ease-out forwards;
+  pointer-events: none;
+}
+@keyframes rippleAnim {
+  to { transform: scale(1); opacity: 0; }
+}

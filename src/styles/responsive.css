@@ -1,0 +1,76 @@
+
+.pill { font-size: 13px; }
+.tag { font-size: 12px; }
+
+.faq h2 { font-size: clamp(22px, 3vw, 30px); }
+
+
+
+.join__inner { max-width: 1000px; }
+.join__text h2 { font-size: clamp(24px, 3.2vw, 34px); max-width: none; }
+.join__text p { font-size: 14px; max-width: 380px; }
+.join__card { padding: 28px; gap: 14px; }
+.join__card h3 { font-size: 20px; }
+.join__lead { font-size: 13px; margin-top: -6px; }
+.join__grid { gap: 14px 12px; }
+.field label { font-size: 12.5px; }
+.field input, .field select { font-size: 13.5px; padding: 11px 12px; border-radius: 8px; }
+.join__submit { padding: 13px; font-size: 15px; }
+.join__note { font-size: 11.5px; }
+.greq__hint { font-size: 12px; }
+
+.faq__inner { max-width: 720px; }
+.faq__q { font-size: 14.5px; padding: 14px 18px; text-align: start; }
+.faq__a p { font-size: 13.5px; padding-inline: 18px; }
+.faq__item.is-open .faq__a p { padding: 0 18px 16px; }
+
+
+.gcta__card { max-width: 720px; padding: 14px 20px; }
+.gcta__text b { font-size: 15px; }
+.gcta__text small { font-size: 12px; }
+.gcta__go { font-size: 13px; }
+
+.ghead .container { max-width: 1000px; }
+.ghead__crumbs { font-size: 12px; }
+.ghead h1 { font-size: clamp(24px, 4vw, 34px); }
+.ghead__badge { font-size: 11px; }
+
+.fcta__text h3 { font-size: clamp(17px, 2.2vw, 22px); }
+.fcta__text p { font-size: 13px; }
+.fcta__btn { font-size: 14px; padding: 11px 24px; }
+.fbrand p { font-size: 13px; max-width: 300px; }
+.fbrand__name b { font-size: 18px; }
+.fbrand__name small { font-size: 11px; }
+.fcol h4 { font-size: 15px; }
+.fcol li a, .fcol--contact li { font-size: 13px; }
+.fcol--contact li a { transition: color 0.2s; }
+.fcol--contact li a:hover { color: var(--pink); transform: none; }
+.footer__bottom { font-size: 12px; }
+.footer .container { max-width: 1100px; }
+
+[dir="ltr"] .progress i { transform-origin: left; }
+[dir="ltr"] .fcol li a:hover { transform: translateX(5px); }
+[dir="ltr"] .gcta__card:hover .gcta__go i { transform: translateX(5px); }
+.navbar.is-open .navbar__inner { height: 62px; }
+
+/* ---------- 3) Tablet ---------- */
+@media (max-width: 860px) {
+  .join__text p { max-width: none; }
+  .footer__grid { grid-template-columns: 1fr 1fr; }
+}
+
+/* ---------- Mobile ---------- */
+@media (max-width: 560px) {
+  .join { padding: 40px 0; }
+  .join__card { padding: 20px; }
+  .join__grid { grid-template-columns: 1fr; }
+  .field--full { grid-column: auto; }
+  .fcta { padding: 18px; }
+  .fcta__btn { width: 100%; text-align: center; }
+  .footer__grid { grid-template-columns: 1fr; gap: 26px; }
+  .lask .btn { width: 100%; text-align: center; }
+  .totop { bottom: 14px; inset-inline-start: 14px; }
+}
+
+html { overflow-x: clip; }
+section, footer, aside { overflow-x: clip; }
